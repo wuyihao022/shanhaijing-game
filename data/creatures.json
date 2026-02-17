@@ -1,0 +1,339 @@
+{
+  "creatures": [
+    {
+      "id": 1,
+      "name": "凤凰",
+      "name_en": "Fenghuang",
+      "category": "神兽",
+      "source": "《南山经》",
+      "description": "鸟身龙首，其羽五彩",
+      "abilities": "象征吉祥，飞行极高",
+      "game_role": "坐骑/宠物/祥瑞象征",
+      "image_prompt": "A majestic Chinese phoenix with colorful feathers, dragon head, long flowing tail, in traditional Chinese painting style"
+    },
+    {
+      "id": 2,
+      "name": "麒麟",
+      "name_en": "Qilin", 
+      "category": "神兽",
+      "source": "《南山经》",
+      "description": "鹿身牛尾，马蹄一角",
+      "abilities": "祥瑞之兽，见则天下太平",
+      "game_role": "稀有坐骑/任务奖励",
+      "image_prompt": "Chinese qilin, unicorn-like creature with deer body, ox tail, horse hooves, single horn, scales, in traditional style"
+    },
+    {
+      "id": 3,
+      "name": "夔",
+      "name_en": "Kui",
+      "category": "神兽",
+      "source": "《东山经》",
+      "description": "状如牛，苍身而无角，一足",
+      "abilities": "其皮可制鼓，声震千里",
+      "game_role": "材料掉落/音效素材",
+      "image_prompt": "One-legged mystical ox creature, dark blue-gray body, in ancient Chinese art style"
+    },
+    {
+      "id": 4,
+      "name": "陆吾",
+      "name_en": "Lu Wu",
+      "category": "神兽",
+      "source": "《西山经》",
+      "description": "虎身九尾，人面虎爪",
+      "abilities": "昆仑山神，主管天帝之园",
+      "game_role": "神灵NPC/守护者",
+      "image_prompt": "Nine-tailed tiger deity with human face, divine appearance, ancient Chinese mythological style"
+    },
+    {
+      "id": 5,
+      "name": "开明兽",
+      "name_en": "Kai Ming",
+      "category": "神兽",
+      "source": "《西山经》",
+      "description": "状如虎而九首，皆人面",
+      "abilities": "守卫昆仑之虚",
+      "game_role": "BOSS/副本守护",
+      "image_prompt": "Nine-headed tiger guardian, each head with human face, fierce protector, ancient Chinese art"
+    },
+    {
+      "id": 6,
+      "name": "英招",
+      "name_en": "Ying Zhao",
+      "category": "神兽",
+      "source": "《西山经》",
+      "description": "状如马，人面虎身，有翼",
+      "abilities": "槐江之神",
+      "game_role": "飞行坐骑/神灵",
+      "image_prompt": "Winged horse with human face and tiger body, divine winged creature, Chinese mythological style"
+    },
+    {
+      "id": 7,
+      "name": "白泽",
+      "name_en": "Bai Ze",
+      "category": "瑞兽",
+      "source": "《西山经》",
+      "description": "状如羊，四角，人目",
+      "abilities": "能言语，知万物",
+      "game_role": "稀有NPC/任务给予者",
+      "image_prompt": "Mystical white goat with four horns and human eyes, wise ancient creature, Chinese painting style"
+    },
+    {
+      "id": 8,
+      "name": "乘黄",
+      "name_en": "Cheng Huang",
+      "category": "瑞兽",
+      "source": "《海外西经》",
+      "description": "状如狐，背有角",
+      "abilities": "乘之寿二千岁",
+      "game_role": "顶级坐骑",
+      "image_prompt": "Divine fox with horn on back, mythical creature granting longevity, ancient Chinese art"
+    },
+    {
+      "id": 9,
+      "name": "饕餮",
+      "name_en": "Taotie",
+      "category": "凶兽",
+      "source": "《北山经》",
+      "description": "羊身人面，目在腋下",
+      "abilities": "贪欲之兽",
+      "game_role": "敌人/掉落装备",
+      "image_prompt": "Chinese mythological taotie monster,贪婪 eats everything, ancient bronze vessel style"
+    },
+    {
+      "id": 10,
+      "name": "穷奇",
+      "name_en": "Qiong Qi",
+      "category": "凶兽",
+      "source": "《西山经》",
+      "description": "状如牛，音如狗嗥",
+      "abilities": "食人凶兽",
+      "game_role": "敌人/世界BOSS",
+      "image_prompt": "Fierce tiger-like beast with ox body, black color, hungry ghost monster, ancient Chinese style"
+    },
+    {
+      "id": 11,
+      "name": "梼杌",
+      "name_en": "Tao Wu",
+      "category": "凶兽",
+      "source": "《西山经》",
+      "description": "状如虎，犬毛，长牙",
+      "abilities": "凶兽，顽固不化",
+      "game_role": "敌人/守门怪",
+      "image_prompt": "Stubborn fierce tiger with long fangs and long hair, ancient Chinese mythological beast"
+    },
+    {
+      "id": 12,
+      "name": "混沌",
+      "name_en": "Hundun",
+      "category": "凶兽",
+      "source": "《西山经》",
+      "description": "状如黄囊，赤如丹火，六足四翼",
+      "abilities": "浑沌无面目",
+      "game_role": "稀有精英怪",
+      "image_prompt": "Formless chaos creature, red like fire, six legs four wings, mystical blob, ancient Chinese art"
+    },
+    {
+      "id": 13,
+      "name": "獬豸",
+      "name_en": "Xiezhi",
+      "category": "瑞兽",
+      "source": "《西山经》",
+      "description": "状如牛，独角",
+      "abilities": "能辨是非曲直",
+      "game_role": "审判类NPC/坐骑",
+      "image_prompt": "Mythical unicorn-ox with single horn, justice symbol, ancient Chinese legal symbol"
+    },
+    {
+      "id": 14,
+      "name": "驳",
+      "name_en": "Bo",
+      "category": "瑞兽",
+      "source": "《西山经》",
+      "description": "状如马，白身黑尾，头一角",
+      "abilities": "食虎豹",
+      "game_role": "坐骑/战斗伙伴",
+      "image_prompt": "White horse with black tail and single horn, hunts tigers and leopards, ancient Chinese beast"
+    },
+    {
+      "id": 15,
+      "name": "青鸟",
+      "name_en": "Qing Niao",
+      "category": "瑞兽",
+      "source": "《西山经》",
+      "description": "三首六目，六足",
+      "abilities": "送信神鸟",
+      "game_role": "通信系统/宠物",
+      "image_prompt": "Three-headed six-eyed bird with six legs, blue messenger bird, ancient Chinese mythology"
+    },
+    {
+      "id": 16,
+      "name": "帝江",
+      "name_en": "Di Jiang",
+      "category": "奇兽",
+      "source": "《西山经》",
+      "description": "状如黄囊，赤如丹火，六足四翼",
+      "abilities": "浑敦无面目",
+      "game_role": "特殊生物",
+      "image_prompt": "Yellow sac-like creature with fire, six legs four wings, formless, ancient Chinese myth"
+    },
+    {
+      "id": 17,
+      "name": "刑天",
+      "name_en": "Xing Tian",
+      "category": "奇兽",
+      "source": "《海外西经》",
+      "description": "以乳为目，以脐为口，操干戚以舞",
+      "abilities": "不死之身",
+      "game_role": "传奇人物/挑战BOSS",
+      "image_prompt": "Headless warrior dancing with axe and shield, using nipples as eyes navel as mouth, ancient Chinese"
+    },
+    {
+      "id": 18,
+      "name": "夸父",
+      "name_en": "Kua Fu",
+      "category": "奇兽",
+      "source": "《海外北经》",
+      "description": "巨人，珥两黄蛇",
+      "abilities": "追日",
+      "game_role": "传说任务",
+      "image_prompt": "Giant chasing the sun, wearing two yellow snakes as earrings, ancient Chinese giant"
+    },
+    {
+      "id": 19,
+      "name": "鲲",
+      "name_en": "Kun",
+      "category": "鱼虫",
+      "source": "《北山经》",
+      "description": "鱼身千里",
+      "abilities": "化而为鸟",
+      "game_role": "传说生物/坐骑",
+      "image_prompt": "Giant fish kun, thousands of miles long, transforms into giant peng bird, Chinese myth"
+    },
+    {
+      "id": 20,
+      "name": "鹏",
+      "name_en": "Peng",
+      "category": "鸟禽",
+      "source": "《北山经》",
+      "description": "鸟背千里",
+      "abilities": "飞行极高",
+      "game_role": "顶级坐骑",
+      "image_prompt": "Giant peng bird, wings like clouds, thousands of miles wide, Chinese mythological bird"
+    },
+    {
+      "id": 21,
+      "name": "毕方",
+      "name_en": "Bi Fang",
+      "category": "鸟禽",
+      "source": "《西山经》",
+      "description": "状如鹤，一足，青质赤纹",
+      "abilities": "衔火",
+      "game_role": "特殊生物/任务",
+      "image_prompt": "One-legged fire bird, crane-like with blue body red patterns, carries fire, ancient Chinese"
+    },
+    {
+      "id": 22,
+      "name": "酸与",
+      "name_en": "Suan Yu",
+      "category": "奇兽",
+      "source": "《北山经》",
+      "description": "状如蛇，四翼，六目，三足",
+      "abilities": "见则天下大穰",
+      "game_role": "稀有事件",
+      "image_prompt": "Four-winged snake with six eyes three feet, fortune omen bird-snake, ancient Chinese"
+    },
+    {
+      "id": 23,
+      "name": "讙",
+      "name_en": "Huan",
+      "category": "奇兽",
+      "source": "《北山经》",
+      "description": "状如狐，一尾九首",
+      "abilities": "其音如婴儿",
+      "game_role": "敌人/音效",
+      "image_prompt": "Nine-headed fox with one tail, cries like baby, ancient Chinese mythical beast"
+    },
+    {
+      "id": 24,
+      "name": "犰狳",
+      "name_en": "Qiu Yu",
+      "category": "奇兽",
+      "source": "《南山经》",
+      "description": "状如菟而鸟类，虹广目",
+      "abilities": "见则有大兵",
+      "game_role": "战争预警",
+      "image_prompt": "Rabbit-like creature with bird features and wide eyes, war omen, ancient Chinese"
+    },
+    {
+      "id": 25,
+      "name": "窫窳",
+      "name_en": "Ya Yu",
+      "category": "凶兽",
+      "source": "《北山经》",
+      "description": "状如龙首，食人",
+      "abilities": "凶兽",
+      "game_role": "敌人",
+      "image_prompt": "Dragon-headed beast that eats humans, ancient Chinese monster"
+    },
+    {
+      "id": 26,
+      "name": "狡",
+      "name_en": "Jiao",
+      "category": "瑞兽",
+      "source": "《西山经》",
+      "description": "状如犬，食人",
+      "abilities": "其鸣自呼",
+      "game_role": "敌人/特殊掉落",
+      "image_prompt": "Dog-like beast that eats humans, calls its own name, ancient Chinese"
+    },
+    {
+      "id": 27,
+      "name": "蠃鱼",
+      "name_en": "Luo Yu",
+      "category": "鱼虫",
+      "source": "《西山经》",
+      "description": "鱼身而鸟翼",
+      "abilities": "音如鸳鸯",
+      "game_role": "飞行坐骑",
+      "image_prompt": "Fish with bird wings, makes mandarin duck sound, flying fish, ancient Chinese"
+    },
+    {
+      "id": 28,
+      "name": "河伯",
+      "name_en": "He Bo",
+      "category": "神兽",
+      "source": "《海内经》",
+      "description": "人面鱼身",
+      "abilities": "主管河流",
+      "game_role": "神灵NPC",
+      "image_prompt": "River god with human face and fish body, Chinese water deity"
+    },
+    {
+      "id": 29,
+      "name": "刑天",
+      "name_en": "Xing Tian",
+      "category": "神兽",
+      "source": "《海外西经》",
+      "description": "以乳为目，以脐为口，操干戚以舞",
+      "abilities": "不死之身",
+      "game_role": "传奇人物/挑战BOSS",
+      "image_prompt": "Headless warrior dancing with axe and shield, using nipples as eyes navel as mouth"
+    },
+    {
+      "id": 30,
+      "name": "禹",
+      "name_en": "Yu",
+      "category": "神兽",
+      "source": "《海内经》",
+      "description": "人面蛇身",
+      "abilities": "大禹治水",
+      "game_role": "传说NPC",
+      "image_prompt": "Great Yu with human face and snake body, flood control hero, ancient Chinese"
+    }
+  ],
+  "metadata": {
+    "total": 30,
+    "categories": ["神兽", "瑞兽", "凶兽", "奇兽", "鸟禽", "鱼虫"],
+    "source": "《山海经》原文"
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "plants": [
+    {
+      "id": 1,
+      "name": "祝余",
+      "source": "《南山经》",
+      "description": "状如韭而青华",
+      "effect": "食之不饥",
+      "game_use": "饱食类材料/野外可采集"
+    },
+    {
+      "id": 2,
+      "name": "迷榖",
+      "source": "《南山经》",
+      "description": "状如榖而黑理",
+      "effect": "佩之不迷",
+      "game_use": "导航类道具/防止迷路"
+    },
+    {
+      "id": 3,
+      "name": "育沛",
+      "source": "《南山经》",
+      "description": "状如兰",
+      "effect": "佩之无瘕",
+      "game_use": "药品材料"
+    },
+    {
+      "id": 4,
+      "name": "嘉荣",
+      "source": "《南山经》",
+      "description": "状如穗",
+      "effect": "食之不痈",
+      "game_use": "药品材料"
+    },
+    {
+      "id": 5,
+      "name": "芒草",
+      "source": "《南山经》",
+      "description": "状如藤",
+      "effect": "可以御鱼",
+      "game_use": "钓鱼相关"
+    },
+    {
+      "id": 6,
+      "name": "帝休",
+      "source": "《西山经》",
+      "description": "状如杨",
+      "effect": "服之不忧",
+      "game_use": "心情类药品"
+    },
+    {
+      "id": 7,
+      "name": "帝屋",
+      "source": "《西山经》",
+      "description": "状如椒",
+      "effect": "可以御凶",
+      "game_use": "护身符材料"
+    },
+    {
+      "id": 8,
+      "name": "黄萼",
+      "source": "《西山经》",
+      "description": "状如樗",
+      "effect": "服之不忘",
+      "game_use": "记忆类药品"
+    },
+    {
+      "id": 9,
+      "name": "蘰冬",
+      "source": "《西山经》",
+      "description": "状如乌韭",
+      "effect": "食之不饥",
+      "game_use": "饱食类"
+    },
+    {
+      "id": 10,
+      "name": "芍药",
+      "source": "《西山经》",
+      "description": "状如兰",
+      "effect": "可以御凶",
+      "game_use": "护身符"
+    },
+    {
+      "id": 11,
+      "name": "杜衡",
+      "source": "《西山经》",
+      "description": "状如葵",
+      "effect": "服之不迷",
+      "game_use": "导航"
+    },
+    {
+      "id": 12,
+      "name": "茈虒",
+      "source": "《西山经》",
+      "description": "状如藜",
+      "effect": "可以御火",
+      "game_use": "防火材料"
+    },
+    {
+      "id": 13,
+      "name": "雕棠",
+      "source": "《西山经》",
+      "description": "状如棠",
+      "effect": "服之不聋",
+      "game_use": "听觉类药品"
+    },
+    {
+      "id": 14,
+      "name": "天楄",
+      "source": "《西山经》",
+      "description": "状如荆",
+      "effect": "可以止血",
+      "game_use": "医疗材料"
+    },
+    {
+      "id": 15,
+      "name": "抱木",
+      "source": "《西山经》",
+      "description": "状如构",
+      "effect": "食之不忘",
+      "game_use": "记忆药品"
+    },
+    {
+      "id": 16,
+      "name": "亢木",
+      "source": "《西山经》",
+      "description": "状如枣",
+      "effect": "食之不忘",
+      "game_use": "记忆药品"
+    },
+    {
+      "id": 17,
+      "name": "蒙木",
+      "source": "《西山经》",
+      "description": "状如槐",
+      "effect": "食之不愚",
+      "game_use": "智力药品"
+    },
+    {
+      "id": 18,
+      "name": "茯苓",
+      "source": "《西山经》",
+      "description": "状如兔",
+      "effect": "食之不饥",
+      "game_use": "饱食/中药"
+    },
+    {
+      "id": 19,
+      "name": "羭",
+      "source": "《西山经》",
+      "description": "状如枣",
+      "effect": "可以御兵",
+      "game_use": "防御类"
+    },
+    {
+      "id": 20,
+      "name": "梅",
+      "source": "《西山经》",
+      "description": "状如棠",
+      "effect": "食之已狂",
+      "game_use": "解毒药品"
+    },
+    {
+      "id": 21,
+      "name": "植楮",
+      "source": "《北山经》",
+      "description": "状如葵",
+      "effect": "服之不睡",
+      "game_use": "清醒类"
+    },
+    {
+      "id": 22,
+      "name": "稀莶",
+      "source": "《北山经》",
+      "description": "状如榆",
+      "effect": "食之已疠",
+      "game_use": "医疗"
+    },
+    {
+      "id": 23,
+      "name": "莽草",
+      "source": "《北山经》",
+      "description": "状如藤",
+      "effect": "可以御鱼",
+      "game_use": "钓鱼"
+    },
+    {
+      "id": 24,
+      "name": "莀",
+      "source": "《北山经》",
+      "description": "状如艾",
+      "effect": "服之不愚",
+      "game_use": "智力"
+    },
+    {
+      "id": 25,
+      "name": "桃枝",
+      "source": "《北山经》",
+      "description": "状如竹",
+      "effect": "可以御水",
+      "game_use": "防水材料"
+    },
+    {
+      "id": 26,
+      "name": "钩",
+      "source": "《北山经》",
+      "description": "状如柳",
+      "effect": "食之已疽",
+      "game_use": "医疗"
+    },
+    {
+      "id": 27,
+      "name": "楔",
+      "source": "《北山经》",
+      "description": "状如荆",
+      "effect": "食之已噎",
+      "game_use": "医疗"
+    },
+    {
+      "id": 28,
+      "name": "领胡",
+      "source": "《北山经》",
+      "description": "状如藜",
+      "effect": "食之已狂",
+      "game_use": "解毒"
+    },
+    {
+      "id": 29,
+      "name": "橘柚",
+      "source": "《东山经》",
+      "description": "状如橙",
+      "effect": "食之已疭",
+      "game_use": "医疗"
+    },
+    {
+      "id": 30,
+      "name": "芣苢",
+      "source": "《中山经》",
+      "description": "状如艾",
+      "effect": "食之宜子",
+      "game_use": "生育相关"
+    },
+    {
+      "id": 31,
+      "name": "薯蓣",
+      "source": "《中山经》",
+      "description": "状如署",
+      "effect": "食之已腹痛",
+      "game_use": "医疗"
+    },
+    {
+      "id": 32,
+      "name": "蟠桃",
+      "source": "《西山经》",
+      "description": "昆仑山上",
+      "effect": "延年益寿",
+      "game_use": "顶级材料/仙桃"
+    },
+    {
+      "id": 33,
+      "name": "建木",
+      "source": "《海内经》",
+      "description": "状如牛",
+      "effect": "通天之树",
+      "game_use": "世界树/传送门"
+    },
+    {
+      "id": 34,
+      "name": "扶桑",
+      "source": "《海外东经》",
+      "description": "十个太阳所居",
+      "effect": "日出之地",
+      "game_use": "地图节点"
+    },
+    {
+      "id": 35,
+      "name": "若木",
+      "source": "《大荒北经》",
+      "description": "日落之地",
+      "effect": "神树",
+      "game_use": "地图节点"
+    },
+    {
+      "id": 36,
+      "name": "寻木",
+      "source": "《海内经》",
+      "description": "寻木",
+      "effect": "长生",
+      "game_use": "传说材料"
+    }
+  ],
+  "metadata": {
+    "total": 36,
+    "effects": ["不饥", "不迷", "不忧", "不愚", "不忘", "御火", "御水", "御兵", "已疠", "已疽", "已腹痛", "延年益寿"],
+    "source": "《山海经》原文"
+  }
+}
