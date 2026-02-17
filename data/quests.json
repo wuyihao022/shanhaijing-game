@@ -1,0 +1,624 @@
+{
+  "quests": [
+    {
+      "id": "quest_001",
+      "title": "夸父追日",
+      "title_en": "Kua Fu Chases the Sun",
+      "type": "main",
+      "difficulty": "hard",
+      "source": "《海外北经》",
+      "description": "巨人夸父与日逐走，入日。渴欲得饮，饮于河渭，河渭不足，北饮大泽。未至，道渴而死。弃其杖，化为邓林。",
+      "story": "传说中有一个巨人叫夸父，他想要追赶太阳。当太阳即将落山时，夸父追到了太阳所在的地方。由于极度口渴，他喝干了黄河和渭水，但仍不够止渴。于是他决定去北边的大泽饮水，却在途中因干渴而死。他死后丢弃的手杖变成了一片桃林。",
+      "objectives": [
+        {
+          "id": "1",
+          "description": "在昆仑山找到夸父的遗迹",
+          "type": "explore",
+          "location": "昆仑山"
+        },
+        {
+          "id": "2",
+          "description": "收集三件神器：河图、洛书、息壤",
+          "type": "collect",
+          "items": ["河图", "洛书", "息壤"]
+        },
+        {
+          "id": "3",
+          "description": "战胜太阳的化身-金乌",
+          "type": "combat",
+          "enemy": "金乌"
+        },
+        {
+          "id": "4",
+          "description": "到达虞渊（日落之处）",
+          "type": "reach",
+          "location": "虞渊"
+        }
+      ],
+      "rewards": {
+        "items": ["夸父手杖（神器）", "桃林令牌"],
+        "title": "逐日者",
+        "unlock_quest": "quest_002"
+      },
+      "game_mechanics": {
+        "time_limit": "日落前",
+        "required_level": 30,
+        "recommended_elements": ["火", "土"]
+      }
+    },
+    {
+      "id": "quest_002",
+      "title": "后羿射日",
+      "title_en": "Hou Yi Shoots Down the Suns",
+      "type": "main",
+      "difficulty": "legendary",
+      "source": "《海内经》",
+      "description": "帝俊赐羿彤弓素矰，以扶下国，羿始去恤下地之百艰。",
+      "story": "古时天上有十个太阳，它们轮流照亮世界。但有一天，十个太阳同时出现，导致大地干旱，草木枯焦，民不聊生。天帝赐予后羿神弓，让他下凡拯救苍生。后羿射下九个太阳，只留一个照耀人间。",
+      "objectives": [
+        {
+          "id": "1",
+          "description": "获得神器：彤弓素矰",
+          "type": "obtain",
+          "item": "彤弓素矰"
+        },
+        {
+          "id": "2",
+          "description": "找到十个太阳的藏身之处-扶桑",
+          "type": "explore",
+          "location": "扶桑"
+        },
+        {
+          "id": "3",
+          "description": "依次射下九个太阳",
+          "type": "combat",
+          "enemy": "金乌 x9"
+        },
+        {
+          "id": "4",
+          "description": "与最后一个太阳达成协议",
+          "type": "dialogue",
+          "npc": "太阳化身"
+        }
+      ],
+      "rewards": {
+        "items": ["射日神弓", "日神之泪"],
+        "title": "射日英雄",
+        "unlock_quest": "quest_003"
+      },
+      "game_mechanics": {
+        "time_limit": "无",
+        "required_level": 40,
+        "recommended_elements": ["火", "金"]
+      }
+    },
+    {
+      "id": "quest_003",
+      "title": "嫦娥奔月",
+      "title_en": "Chang E Flies to the Moon",
+      "type": "main",
+      "difficulty": "medium",
+      "source": "《海内经》",
+      "description": "羿请不死之药于西王母，姮娥窃以奔月。",
+      "story": "后羿从西王母那里求得不死药，他的妻子嫦娥偷吃了仙药，飞升到月亮上。从此嫦娥住在月宫的广寒宫中，只有玉兔陪伴。",
+      "objectives": [
+        {
+          "id": "1",
+          "description": "取得西王母的信任",
+          "type": "quest",
+          "npc": "西王母"
+        },
+        {
+          "id": "2",
+          "description": "获取不死药",
+          "type": "collect",
+          "item": "不死药"
+        },
+        {
+          "id": "3",
+          "description": "选择：帮助嫦娥奔月 or 阻止嫦娥",
+          "type": "choice",
+          "choices": [
+            {
+              "option": "帮助嫦娥",
+              "result": "嫦娥成功奔月，获得月神祝福"
+            },
+            {
+              "option": "阻止嫦娥",
+              "result": "后羿与嫦娥团聚，但失去不死药"
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "description": "在月宫与嫦娥对话",
+          "type": "dialogue",
+          "location": "月宫",
+          "npc": "嫦娥"
+        }
+      ],
+      "rewards": {
+        "items": ["月神祝福", "玉兔"],
+        "title": "月宫之友"
+      },
+      "game_mechanics": {
+        "required_level": 25,
+        "recommended_elements": ["月", "水"]
+      }
+    },
+    {
+      "id": "quest_004",
+      "title": "刑天舞干戚",
+      "title_en": "Xing Tian Dances with Axe and Shield",
+      "type": "main",
+      "difficulty": "hard",
+      "source": "《海外西经》",
+      "description": "刑天与帝争神，帝断其首，葬之常羊之山。乃以乳为目，以脐为口，操干戚以舞。",
+      "story": "刑天是炎帝的手下，他与天帝争夺神位。天帝砍下了他的头，把他埋在常羊山。但刑天并没有死去，他用乳头当眼睛，肚脐当嘴巴，仍然挥舞着盾牌和斧头继续战斗。",
+      "objectives": [
+        {
+          "id": "1",
+          "description": "找到刑天之墓",
+          "type": "explore",
+          "location": "常羊山"
+        },
+        {
+          "id": "2",
+          "description": "对抗天帝残存的意志",
+          "type": "combat",
+          "enemy": "天帝意志"
+        },
+        {
+          "id": "3",
+          "description": "与无头刑天对话",
+          "type": "dialogue",
+          "npc": "刑天"
+        },
+        {
+          "id": "4",
+          "description": "完成刑天的意志：舞干戚",
+          "type": "ritual"
+        }
+      ],
+      "rewards": {
+        "items": ["干戚神兵", "不屈之魂"],
+        "title": "战斗意志继承者"
+      },
+      "game_mechanics": {
+        "required_level": 35,
+        "recommended_elements": ["火", "金"]
+      }
+    },
+    {
+      "id": "quest_005",
+      "title": "精卫填海",
+      "title_en": "Jingwei Fills the Sea",
+      "type": "side",
+      "difficulty": "easy",
+      "source": "《北山经》",
+      "description": "又北二百里，曰发鸠之山，其上多柘木，有鸟焉，其状如乌，文首，白喙，赤足，名曰'精卫'，其鸣自詨。是炎帝之少女，名曰女娃，女娃游于东海，溺而不返，故为精卫，常衔西山之木石，以堙于东海。",
+      "story": "炎帝的小女儿女娃去东海游玩，不幸溺水身亡。她的灵魂化作一只精卫鸟，常常衔来西山的木石，想要填平东海。",
+      "objectives": [
+        {
+          "id": "1",
+          "description": "在发鸠山找到精卫",
+          "type": "explore",
+          "location": "发鸠山"
+        },
+        {
+          "id": "2",
+          "description": "帮助精卫收集木石",
+          "type": "collect",
+          "item": "木石 x50"
+        },
+        {
+          "id": "3",
+          "description": "了解精卫的故事",
+          "type": "dialogue",
+          "npc": "精卫"
+        }
+      ],
+      "rewards": {
+        "items": ["精卫羽毛", "坚韧之心"],
+        "title": "填海者"
+      },
+      "game_mechanics": {
+        "required_level": 1,
+        "recommended_elements": ["火", "水"]
+      }
+    },
+    {
+      "id": "quest_006",
+      "title": "大禹治水",
+      "title_en": "Yu Controls the Waters",
+      "type": "main",
+      "difficulty": "legendary",
+      "source": "《海内经》",
+      "description": "洪水滔天，鲧窃帝之息壤以堙洪水，不待帝命。帝令祝融杀鲧于羽郊。鲧复生禹，帝乃命禹卒布土以定九州。",
+      "story": "上古时期洪水滔天，鲧（禹的父亲）偷取天帝的息壤来堵塞洪水，但因违抗帝命被祝融杀死。鲧死后三年尸体不腐，禹从其中诞生。禹继承父志，疏导洪水，最终平定九州。",
+      "objectives": [
+        {
+          "id": "1",
+          "description": "找到被囚禁的鲧",
+          "type": "explore",
+          "location": "羽郊"
+        },
+        {
+          "id": "2",
+          "description": "获取息壤",
+          "type": "obtain",
+          "item": "息壤"
+        },
+        {
+          "id": "3",
+          "description": "疏通九水：弱水、黑水、河、济、江、淮、河、渭、泗",
+          "type": "quest",
+          "sub_quests": ["疏导弱水", "疏导黑水", "疏导黄河", "疏导长江"]
+        },
+        {
+          "id": "4",
+          "description": "定鼎九州",
+          "type": "ritual",
+          "location": "九州"
+        }
+      ],
+      "rewards": {
+        "items": ["禹王鼎", "九州印", "息壤"],
+        "title": "禹帝",
+        "unlock_quest": "quest_007"
+      },
+      "game_mechanics": {
+        "required_level": 50,
+        "recommended_elements": ["土", "水"]
+      }
+    },
+    {
+      "id": "quest_007",
+      "title": "黄帝战蚩尤",
+      "title_en": "Huang Di Battles Chi You",
+      "type": "main",
+      "difficulty": "legendary",
+      "source": "《大荒北经》",
+      "description": "蚩尤作兵伐黄帝，黄帝乃令应龙攻之冀州之野。",
+      "story": "蚩尤是九黎族的首领，他制造兵器攻打黄帝。黄帝在冀州之野与蚩尤大战，最终在九天玄女的帮助下战胜蚩尤，统一了华夏。",
+      "objectives": [
+        {
+          "id": "1",
+          "description": "在冀州之野与黄帝结盟",
+          "type": "dialogue",
+          "npc": "黄帝"
+        },
+        {
+          "id": "2",
+          "description": "获取神器：轩辕剑",
+          "type": "obtain",
+          "item": "轩辕剑"
+        },
+        {
+          "id": "3",
+          "description": "战胜蚩尤的八十一兄弟",
+          "type": "combat",
+          "enemy": "蚩尤八十一兄弟"
+        },
+        {
+          "id": "4",
+          "description": "最终决战：击败蚩尤",
+          "type": "boss",
+          "enemy": "蚩尤"
+        }
+      ],
+      "rewards": {
+        "items": ["轩辕剑", "黄帝印", "战神称号"],
+        "title": "华夏共主"
+      },
+      "game_mechanics": {
+        "required_level": 45,
+        "recommended_elements": ["金", "火"]
+      }
+    },
+    {
+      "id": "quest_008",
+      "title": "河伯娶妇",
+      "title_en": "River God Takes a Wife",
+      "type": "side",
+      "difficulty": "medium",
+      "source": "《海内经》",
+      "description": "河伯化为白龙，游于水旁，帝羿射杀河伯。",
+      "story": "河伯是黄河之神，他经常化为白龙在水面游玩。后羿误会他是在祸害百姓，一箭射杀了他。这个故事也反映了人与神之间的误解。",
+      "objectives": [
+        {
+          "id": "1",
+          "description": "调查河伯的真实身份",
+          "type": "investigate",
+          "location": "黄河"
+        },
+        {
+          "id": "2",
+          "description": "与河伯对话",
+          "type": "dialogue",
+          "npc": "河伯"
+        },
+        {
+          "id": "3",
+          "description": "选择：帮助河伯 or 站在后羿一边",
+          "type": "choice"
+        }
+      ],
+      "rewards": {
+        "items": ["河神祝福", "水灵珠"],
+        "title": "河神之友"
+      },
+      "game_mechanics": {
+        "required_level": 20,
+        "recommended_elements": ["水"]
+      }
+    },
+    {
+      "id": "quest_009",
+      "title": "帝俊之国",
+      "title_en": "The Kingdom of Di Qun",
+      "type": "main",
+      "difficulty": "hard",
+      "source": "《大荒东经》",
+      "description": "帝俊生中容，中容人食兽、木实，使四鸟：虎、豹、熊、罴。",
+      "story": "帝俊是上古天帝之一，他的儿子中容建立了的国家。那里的人们以野兽和树木果实为食，驯养四种猛兽：虎、豹、熊、罴。",
+      "objectives": [
+        {
+          "id": "1",
+          "description": "找到帝俊的宫殿-玄圃",
+          "type": "explore",
+          "location": "玄圃"
+        },
+        {
+          "id": "2",
+          "description": "了解帝俊的子女们",
+          "type": "dialogue",
+          "npcs": ["中容", "晏龙", "八子"]
+        },
+        {
+          "id": "3",
+          "description": "获取帝俊的祝福",
+          "type": "ritual"
+        }
+      ],
+      "rewards": {
+        "items": ["帝俊祝福", "四兽驯化术"],
+        "title": "天帝之子"
+      },
+      "game_mechanics": {
+        "required_level": 35,
+        "recommended_elements": ["木", "土"]
+      }
+    },
+    {
+      "id": "quest_010",
+      "title": "刑天与帝争神",
+      "title_en": "Xing Tian vs The Emperor",
+      "type": "main",
+      "difficulty": "hard",
+      "source": "《海外西经》",
+      "description": "刑天与帝争神，帝断其首，葬之常羊之山。",
+      "story": "刑天与天帝争夺神位，战败后被斩首。但他以乳为目、以脐为口，继续挥舞武器战斗，象征着不屈的意志。",
+      "objectives": [
+        {
+          "id": "1",
+          "description": "了解刑天与天帝的恩怨",
+          "type": "investigate"
+        },
+        {
+          "id": "2",
+          "description": "找到常羊山",
+          "type": "explore",
+          "location": "常羊山"
+        },
+        {
+          "id": "3",
+          "description": "帮助刑天完成最后的战斗",
+          "type": "combat",
+          "enemy": "天帝意志"
+        }
+      ],
+      "rewards": {
+        "items": ["不屈之魂", "刑天战意"],
+        "title": "永战者"
+      },
+      "game_mechanics": {
+        "required_level": 30,
+        "recommended_elements": ["火", "金"]
+      }
+    },
+    {
+      "id": "quest_011",
+      "title": "白蛇传说",
+      "title_en": "The White Snake Legend",
+      "type": "side",
+      "difficulty": "medium",
+      "source": "《海内经》",
+      "description": "有人名曰赤水女子献。",
+      "story": "白蛇化身的传说源于山海经中赤水女子献的故事，后来演变为白娘子传说的原型。",
+      "objectives": [
+        {
+          "id": "1",
+          "description": "在赤水找到女子献的遗迹",
+          "type": "explore",
+          "location": "赤水"
+        },
+        {
+          "id": "2",
+          "description": "了解白蛇的前世今生",
+          "type": "dialogue"
+        }
+      ],
+      "rewards": {
+        "items": ["白蛇之泪"],
+        "title": "蛇仙之友"
+      },
+      "game_mechanics": {
+        "required_level": 15
+      }
+    },
+    {
+      "id": "quest_012",
+      "title": "神农尝百草",
+      "title_en": "Shennong Tastes Hundred Herbs",
+      "type": "side",
+      "difficulty": "medium",
+      "source": "《南山经》",
+      "description": "神农尝百草，一日而遇七十毒。",
+      "story": "神农氏是农业和医药的发明者，他亲自品尝各种草药，多次中毒又用茶解毒，最终编写了《神农本草经》。",
+      "objectives": [
+        {
+          "id": "1",
+          "description": "找到神农氏",
+          "type": "dialogue",
+          "npc": "神农"
+        },
+        {
+          "id": "2",
+          "description": "收集各种草药",
+          "type": "collect",
+          "item": "草药 x20"
+        },
+        {
+          "id": "3",
+          "description": "解毒任务",
+          "type": "survival",
+          "danger_level": "high"
+        }
+      ],
+      "rewards": {
+        "items": ["神农本草经", "百草解毒术"],
+        "title": "草药大师"
+      },
+      "game_mechanics": {
+        "required_level": 20,
+        "recommended_elements": ["木", "火"]
+      }
+    },
+    {
+      "id": "quest_013",
+      "title": "寻找三神山",
+      "title_en": "Quest for the Three Sacred Mountains",
+      "type": "side",
+      "difficulty": "medium",
+      "source": "《海内经》",
+      "description": "蓬菜、玉闾、方丈瀛洲在海中。",
+      "story": "传说渤海中有三座神山：蓬莱、方丈、瀛洲，是神仙居住的地方。",
+      "objectives": [
+        {
+          "id": "1",
+          "description": "打造出海船只",
+          "type": "craft",
+          "item": "神舟"
+        },
+        {
+          "id": "2",
+          "description": "抵达蓬莱山",
+          "type": "reach",
+          "location": "蓬莱"
+        },
+        {
+          "id": "3",
+          "description": "抵达方丈山",
+          "type": "reach",
+          "location": "方丈"
+        },
+        {
+          "id": "4",
+          "description": "抵达瀛洲山",
+          "type": "reach",
+          "location": "瀛洲"
+        }
+      ],
+      "rewards": {
+        "items": ["神仙祝福", "长生不老药"],
+        "title": "海上仙人"
+      },
+      "game_mechanics": {
+        "required_level": 25,
+        "required_item": "神舟"
+      }
+    },
+    {
+      "id": "quest_014",
+      "title": "共工触不周山",
+      "title_en": "Gong Gong Hits Buzhou Mountain",
+      "type": "main",
+      "difficulty": "hard",
+      "source": "《大荒西经》",
+      "description": "共工臣名曰相繇，九首蛇身，自环，食于九土。其所歍所尼，即为源泽。",
+      "story": "水神共工与火神祝融不和，发大水导致人间灾难。",
+      "objectives": [
+        {
+          "id": "1",
+          "description": "调查洪水源头",
+          "type": "investigate"
+        },
+        {
+          "id": "2",
+          "description": "找到不周山",
+          "type": "explore",
+          "location": "不周山"
+        },
+        {
+          "id": "3",
+          "description": "阻止共工",
+          "type": "combat",
+          "enemy": "共工"
+        }
+      ],
+      "rewards": {
+        "items": ["水神之力", "不周山石"],
+        "title": "水神克星"
+      },
+      "game_mechanics": {
+        "required_level": 40,
+        "recommended_elements": ["土", "火"]
+      }
+    },
+    {
+      "id": "quest_015",
+      "title": "九尾狐传说",
+      "title_en": "The Nine-Tailed Fox Legend",
+      "type": "side",
+      "difficulty": "medium",
+      "source": "《南山经》",
+      "description": "青丘之山，有兽焉，其状如狐而九尾。",
+      "story": "青丘山上有一种神兽，形状像狐狸，有九条尾巴。传说九尾狐有灵性，修炼千年可成仙。",
+      "objectives": [
+        {
+          "id": "1",
+          "description": "探索青丘山",
+          "type": "explore",
+          "location": "青丘山"
+        },
+        {
+          "id": "2",
+          "description": "寻找九尾狐",
+          "type": "search",
+          "npc": "九尾狐"
+        },
+        {
+          "id": "3",
+          "description": "了解九尾狐的心愿",
+          "type": "dialogue"
+        }
+      ],
+      "rewards": {
+        "items": ["九尾灵尾", "魅惑之瞳"],
+        "title": "狐仙之友"
+      },
+      "game_mechanics": {
+        "required_level": 15,
+        "recommended_elements": ["木", "火"]
+      }
+    }
+  ],
+  "metadata": {
+    "total_quests": 15,
+    "main_quests": 7,
+    "side_quests": 8,
+    "difficulty_levels": ["easy", "medium", "hard", "legendary"],
+    "source": "《山海经》原文"
+  }
+}
