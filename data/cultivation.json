@@ -1,0 +1,440 @@
+{
+  "cultivation_system": {
+    "name": "山海经修仙体系",
+    "description": "基于山海经世界观修仙体系",
+    
+    "realms": [
+      {
+        "id": "realm_1",
+        "name": "炼气期",
+        "name_en": "Qi Refining",
+        "level_range": "1-10",
+        "description": "吸收天地灵气，淬炼肉身",
+        "stats_bonus": {
+          "hp": 100,
+          "attack": 10,
+          "defense": 5,
+          "speed": 5
+        },
+        "cultivation_requirement": {
+          "realm_points": 0,
+          "days": 0
+        },
+        "unlocks": {
+          "skills": ["引气术", "淬体术"],
+          "equipment_tier": 1,
+          "mount": false,
+          "max_followers": 0
+        },
+        "enemies": ["普通野兽", "小妖", "山精"],
+        "items_drop": ["灵气草", "低级灵石", "兽皮"]
+      },
+      {
+        "id": "realm_2",
+        "name": "筑基期",
+        "name_en": "Foundation Building",
+        "level_range": "11-20",
+        "description": "筑造道基，凝聚灵气源泉",
+        "stats_bonus": {
+          "hp": 300,
+          "attack": 30,
+          "defense": 15,
+          "speed": 10
+        },
+        "cultivation_requirement": {
+          "realm_points": 1000,
+          "days": 30
+        },
+        "unlocks": {
+          "skills": ["灵气化形", "护体灵光"],
+          "equipment_tier": 2,
+          "mount": false,
+          "max_followers": 1
+        },
+        "enemies": ["筑基妖怪", "山神", "魍魉"],
+        "items_drop": ["筑基丹", "中品灵石", "灵木"]
+      },
+      {
+        "id": "realm_3",
+        "name": "结丹期",
+        "name_en": "Core Formation",
+        "level_range": "21-30",
+        "description": "凝聚金丹，步入强者行列",
+        "stats_bonus": {
+          "hp": 800,
+          "attack": 80,
+          "defense": 40,
+          "speed": 25
+        },
+        "cultivation_requirement": {
+          "realm_points": 5000,
+          "days": 90
+        },
+        "unlocks": {
+          "skills": ["金丹之力", "千里眼神通"],
+          "equipment_tier": 3,
+          "mount": "御剑",
+          "max_followers": 2
+        },
+        "enemies": ["结丹大妖", "古神残魂", "凶兽"],
+        "items_drop": ["结金丹", "上品灵石", "异兽内丹"]
+      },
+      {
+        "id": "realm_4",
+        "name": "元婴期",
+        "name_en": "Nascent Soul",
+        "level_range": "31-40",
+        "description": "孕育元婴，神通广大",
+        "stats_bonus": {
+          "hp": 2000,
+          "attack": 200,
+          "defense": 100,
+          "speed": 60
+        },
+        "cultivation_requirement": {
+          "realm_points": 20000,
+          "days": 180
+        },
+        "unlocks": {
+          "skills": ["元婴出窍", "化身术"],
+          "equipment_tier": 4,
+          "mount": "御风",
+          "max_followers": 3
+        },
+        "enemies": ["元婴老怪", "上古凶兽", "域外天魔"],
+        "items_drop": ["元婴果", "极品灵石", "天材地宝"]
+      },
+      {
+        "id": "realm_5",
+        "name": "化神期",
+        "name_en": "Transcendence",
+        "level_range": "41-50",
+        "description": "化凡为神，返璞归真",
+        "stats_bonus": {
+          "hp": 5000,
+          "attack": 500,
+          "defense": 250,
+          "speed": 150
+        },
+        "cultivation_requirement": {
+          "realm_points": 80000,
+          "days": 365
+        },
+        "unlocks": {
+          "skills": ["天地同寿", "移山填海"],
+          "equipment_tier": 5,
+          "mount": "彩云",
+          "max_followers": 5
+        },
+        "enemies": ["真仙残影", "天庭神将", "混沌生物"],
+        "items_drop": ["仙气结晶", "神器碎片", "大道碎片"]
+      },
+      {
+        "id": "realm_6",
+        "name": "大乘期",
+        "name_en": "Mahayana",
+        "level_range": "51-60",
+        "description": "渡劫飞升的最后境界",
+        "stats_bonus": {
+          "hp": 12000,
+          "attack": 1200,
+          "defense": 600,
+          "speed": 350
+        },
+        "cultivation_requirement": {
+          "realm_points": 300000,
+          "days": 730
+        },
+        "unlocks": {
+          "skills": ["捏死重生", "法则领域"],
+          "equipment_tier": 6,
+          "mount": "法则之翼",
+          "max_followers": 10
+        },
+        "enemies": ["雷劫", "心魔", "天道意志"],
+        "items_drop": ["渡劫玉符", "法则之源", "天书残页"]
+      },
+      {
+        "id": "realm_7",
+        "name": "仙人",
+        "name_en": "Immortal",
+        "level_range": "61-99",
+        "description": "飞升仙界，与天同寿",
+        "stats_bonus": {
+          "hp": 50000,
+          "attack": 5000,
+          "defense": 2500,
+          "speed": 1000
+        },
+        "cultivation_requirement": {
+          "realm_points": 1000000,
+          "days": 1500
+        },
+        "unlocks": {
+          "skills": ["仙术", "法则掌控"],
+          "equipment_tier": 7,
+          "mount": "仙鹤/金龙",
+          "max_followers": 20
+        },
+        "enemies": ["仙界巨擘", "域外魔尊"],
+        "items_drop": ["仙品材料", "法则印记"]
+      }
+    ],
+    
+    "attributes": {
+      "life": {
+        "name": "生命",
+        "base": 100,
+        "growth": 50,
+        "per_level": 10
+      },
+      "qi": {
+        "name": "灵气",
+        "base": 50,
+        "growth": 30,
+        "per_level": 8,
+        "description": "法术消耗资源"
+      },
+      "attack": {
+        "name": "攻击力",
+        "base": 10,
+        "growth": 5,
+        "per_level": 2
+      },
+      "defense": {
+        "name": "防御力",
+        "base": 5,
+        "growth": 3,
+        "per_level": 1
+      },
+      "speed": {
+        "name": "速度",
+        "base": 5,
+        "growth": 2,
+        "per_level": 1,
+        "description": "影响回合顺序"
+      },
+      "crit": {
+        "name": "暴击率",
+        "base": 5,
+        "growth": 1,
+        "per_level": 0.5,
+        "max": 50
+      },
+      "evasion": {
+        "name": "闪避率",
+        "base": 3,
+        "growth": 1,
+        "per_level": 0.3,
+        "max": 40
+      },
+      "luck": {
+        "name": "幸运",
+        "base": 1,
+        "growth": 0.5,
+        "per_level": 0.1,
+        "description": "掉落率和稀有掉落"
+      }
+    },
+    
+    "elements": {
+      "metal": {
+        "name": "金",
+        "strength": ["木"],
+        "weakness": ["火"],
+        "color": "#FFD700"
+      },
+      "wood": {
+        "name": "木",
+        "strength": ["土"],
+        "weakness": ["金"],
+        "color": "#228B22"
+      },
+      "water": {
+        "name": "水",
+        "strength": ["火"],
+        "weakness": ["土"],
+        "color": "#1E90FF"
+      },
+      "fire": {
+        "name": "火",
+        "strength": ["金"],
+        "weakness": ["水"],
+        "color": "#FF4500"
+      },
+      "earth": {
+        "name": "土",
+        "strength": ["水"],
+        "weakness": ["木"],
+        "color": "#8B4513"
+      },
+      "void": {
+        "name": "虚无",
+        "strength": [],
+        "weakness": [],
+        "description": "渡劫后领悟",
+        "color": "#9400D3"
+      }
+    },
+    
+    "equipment_tiers": [
+      {
+        "tier": 1,
+        "name": "凡器",
+        "level_req": 1,
+        "stats_multiplier": 1,
+        "example": "铁剑、粗布衣"
+      },
+      {
+        "tier": 2,
+        "name": "灵器",
+        "level_req": 11,
+        "stats_multiplier": 1.5,
+        "example": "灵木剑、法袍"
+      },
+      {
+        "tier": 3,
+        "name": "法宝",
+        "level_req": 21,
+        "stats_multiplier": 2,
+        "example": "金丹印、护魂塔"
+      },
+      {
+        "tier": 4,
+        "name": "仙器",
+        "level_req": 31,
+        "stats_multiplier": 3,
+        "example": "元婴尺、飞仙剑"
+      },
+      {
+        "tier": 5,
+        "name": "神器",
+        "level_req": 41,
+        "stats_multiplier": 5,
+        "example": "东皇钟、轩辕剑"
+      },
+      {
+        "tier": 6,
+        "name": "后天灵宝",
+        "level_req": 51,
+        "stats_multiplier": 8,
+        "example": "山河图、太极图"
+      },
+      {
+        "tier": 7,
+        "name": "先天至宝",
+        "level_req": 61,
+        "stats_multiplier": 15,
+        "example": "混沌珠、造化玉碟"
+      }
+    ],
+    
+    "realm_points_sources": [
+      {
+        "activity": "修炼",
+        "points_per_hour": 10,
+        "multiplier": 1
+      },
+      {
+        "activity": "战斗",
+        "points_per_enemy": "enemy_level * 5",
+        "multiplier": 1
+      },
+      {
+        "activity": "完成任务",
+        "points": "quest_difficulty * 100",
+        "multiplier": 1
+      },
+      {
+        "activity": "服用天材地宝",
+        "points": "item_value / 10",
+        "multiplier": 1
+      },
+      {
+        "activity": "境界突破",
+        "points": "realm_level * 500",
+        "one_time": true
+      }
+    ],
+    
+    "breakthrough_system": {
+      "success_rate_base": 50,
+      "success_rate_bonus": {
+        "max_hp_potion": 10,
+        "spirit_pill": 15,
+        "rebirth_fruit": 20,
+        "perfect_condition": 10
+      },
+      "failure_penalty": {
+        "realm_points_loss": 0.2,
+        "hp_loss": 0.5,
+        "qi_loss": 0.3
+      },
+      "breakthrough_trials": [
+        "心魔劫",
+        "雷劫",
+        "天火劫",
+        "虚空大劫"
+      ]
+    }
+  },
+  
+  "monster_tiers": [
+    {
+      "tier": 1,
+      "level_range": "1-10",
+      "name": "野兽精怪",
+      "hp_multiplier": 1,
+      "attack_multiplier": 1,
+      "example": "野猪精、灰狼、山鸡妖"
+    },
+    {
+      "tier": 2,
+      "level_range": "11-20",
+      "name": "筑基妖怪",
+      "hp_multiplier": 2,
+      "attack_multiplier": 1.5,
+      "example": "虎妖、熊怪、蛇精"
+    },
+    {
+      "tier": 3,
+      "level_range": "21-30",
+      "name": "结丹大妖",
+      "hp_multiplier": 4,
+      "attack_multiplier": 2,
+      "example": "狻猊、狴犴、饕餮残魂"
+    },
+    {
+      "tier": 4,
+      "level_range": "31-40",
+      "name": "上古凶兽",
+      "hp_multiplier": 8,
+      "attack_multiplier": 3,
+      "example": "穷奇、梼杌、混沌"
+    },
+    {
+      "tier": 5,
+      "level_range": "41-50",
+      "name": "真仙残影",
+      "hp_multiplier": 15,
+      "attack_multiplier": 5,
+      "example": "天兵残影、天将投影"
+    },
+    {
+      "tier": 6",
+      "level_range": "51-60",
+      "name": "天道意志",
+      "hp_multiplier": 25,
+      "attack_multiplier": 8,
+      "example": "雷劫化形、心魔化体"
+    },
+    {
+      "tier": 7,
+      "level_range": "61-99",
+      "name": "仙界巨擘",
+      "hp_multiplier": 50,
+      "attack_multiplier": 15,
+      "example": "仙王投影、魔尊分身"
+    }
+  ]
+}
